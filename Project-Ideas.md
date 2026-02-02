@@ -7,7 +7,7 @@ Welcome to the swarm-external-secrets wiki!
 
 
 ## GSoC 2026 Project Ideas
-## Project Idea 1: Swarm External Secrets - Enterprise Security & Provider Ecosystem Expansion
+## Project Idea 1: Implement Enterprise Security & Provider Ecosystem Expansion
 
 ## Abstract
 
@@ -76,3 +76,32 @@ The combined implementation will bring feature parity with modern secrets manage
 - Duration : 350 Hours
 - Complexity : Hard
 - Potential Mentors : Sai Sanjay , Ivan Ogasawara
+
+## References
+
+
+| **external-secrets Operator**    | https://external-secrets.io/                                          |
+| -------------------------------- | --------------------------------------------------------------------- |
+| **external-secrets GitHub**      | https://github.com/external-secrets/external-secrets                  |
+| **Docker Secrets**               | https://docs.docker.com/engine/swarm/secrets/                         |
+| **Docker Plugin SDK**            | https://github.com/docker/go-plugins-helpers                          |
+| **Docker Engine SDK**            | https://docs.docker.com/engine/api/sdk/                               |
+| **Vault JWT/OIDC Auth**          | https://developer.hashicorp.com/vault/docs/auth/jwt                   |
+| **Vault TLS/mTLS**               | https://developer.hashicorp.com/vault/docs/configuration/listener/tcp |
+| **RFC 7519 - JWT**               | https://tools.ietf.org/html/rfc7519                                   |
+| **OpenID Connect Core**          | https://openid.net/specs/openid-connect-core-1_0.html                 |
+| **OAuth 2.0 Client Credentials** | https://tools.ietf.org/html/rfc6749#section-4.4                       |
+| **Go crypto/tls**                | https://pkg.go.dev/crypto/tls                                         |
+| **Docker Plugin Development**    | https://docs.docker.com/engine/extend/plugin_api/                     |
+
+| Provider                | API Documentation                                               | Go SDK                                               |
+| ----------------------- | --------------------------------------------------------------- | ---------------------------------------------------- |
+| **HashiCorp Vault**     | https://developer.hashicorp.com/vault/api-docs                  | https://github.com/hashicorp/vault/tree/main/api     |
+| **AWS Secrets Manager** | https://docs.aws.amazon.com/secretsmanager/latest/apireference/ | https://github.com/aws/aws-sdk-go-v2                 |
+| **GCP Secret Manager**  | https://cloud.google.com/secret-manager/docs/reference/rest     | https://pkg.go.dev/cloud.google.com/go/secretmanager |
+| **Azure Key Vault**     | https://docs.microsoft.com/en-us/rest/api/keyvault/             | https://github.com/Azure/azure-sdk-for-go            |
+| **OpenBao**             | https://openbao.org/docs/                                       | https://github.com/openbao/openbao/tree/main/api     |
+| **1Password Connect**   | https://developer.1password.com/docs/connect/                   | https://github.com/1Password/connect-sdk-go          |
+| **Doppler**             | https://docs.doppler.com/reference/api                          | None (HTTP client)                                   |
+| **Infisical**           | https://infisical.com/docs/api-reference/overview/introduction  | https://github.com/Infisical/go-sdk                  |
+
