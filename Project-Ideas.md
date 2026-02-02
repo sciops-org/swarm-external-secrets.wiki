@@ -6,8 +6,8 @@ Welcome to the swarm-external-secrets wiki!
 - **Code of Conduct**: https://github.com/sugar-org/swarm-external-secrets/blob/main/CODE_OF_CONDUCT.md
 
 
-## GSoC 2026 Project Idea
-## Project Proposal: Swarm External Secrets - Enterprise Security & Provider Ecosystem Expansion
+## GSoC 2026 Project Ideas
+## Project Idea 1: Swarm External Secrets - Enterprise Security & Provider Ecosystem Expansion
 
 ## Abstract
 
