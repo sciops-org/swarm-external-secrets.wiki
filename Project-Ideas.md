@@ -75,7 +75,7 @@ The combined implementation will bring feature parity with modern secrets manage
 
 - Duration : 350 Hours
 - Complexity : Hard
-- Potential Mentors : Sai Sanjay , Ivan Ogasawara
+- Potential Mentors : [Sai Sanjay](https://github.com/sanjay7178/) , [Ivan Ogasawara](https://github.com/xmnlab/) , [Sarath Chandra](https://github.com/sarath191181208)
 
 ## References
 
