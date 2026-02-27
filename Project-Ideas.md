@@ -9,6 +9,8 @@ Welcome to the swarm-external-secrets wiki!
 ## GSoC 2026 Project Ideas
 ## Project Idea 1: Implement Enterprise Security & Provider Ecosystem Expansion
 
+Discord Communication Server : https://discord.gg/4NYdBu7bZy
+
 ## Abstract
 
 **swarm-external-secrets** is a Docker plugin that bridges external secrets management systems with Docker Swarm's native secrets infrastructure. While the project successfully provides basic secret synchronization for 5 providers (HashiCorp Vault, AWS Secrets Manager, GCP Secret Manager, Azure Key Vault, OpenBao), it currently lacks several security features, authentication methods, provider integrations, and observability capabilities that are standard in enterprise-grade secrets management solutions like the Kubernetes-based [external-secrets](https://github.com/external-secrets/external-secrets) operator.
