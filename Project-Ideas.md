@@ -45,13 +45,13 @@ The combined implementation will bring feature parity with modern secrets manage
 
 ### Existing Capabilities
 
-| Provider            | Auth Methods                        | TLS                | Rotation | Push |
-| ------------------- | ----------------------------------- | ------------------ | -------- | ---- |
-| HashiCorp Vault     | Token, AppRole                      | ✅ CA + Client Cert | ✅        | ❌    |
-| AWS Secrets Manager | IAM Credentials, Profiles           | ❌                  | ✅        | ❌    |
-| GCP Secret Manager  | Not Implemented yet                 | ❌                  | ❌        | ❌    |
-| Azure Key Vault     | Service Principal, Managed Identity | ✅ (SDK)            | ✅        | ❌    |
-| OpenBao             | Token, AppRole                      | ✅ CA + Client Cert | ✅        | ❌    |
+| Provider            | Auth Methods                        | TLS                | Rotation |
+| ------------------- | ----------------------------------- | ------------------ | -------- |
+| HashiCorp Vault     | Token, AppRole                      | ✅ CA + Client Cert | ✅        |
+| AWS Secrets Manager | IAM Credentials, Profiles           | ❌                  | ✅        |
+| GCP Secret Manager  | Not Implemented yet                 | ❌                  | ❌        |
+| Azure Key Vault     | Service Principal, Managed Identity | ✅ (SDK)            | ✅        |
+| OpenBao             | Token, AppRole                      | ✅ CA + Client Cert | ✅        |
 
 
 ---
