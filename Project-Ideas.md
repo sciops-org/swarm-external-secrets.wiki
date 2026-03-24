@@ -18,8 +18,7 @@ Discord Communication Server : https://discord.gg/4NYdBu7bZy
 This project aims to transform `swarm-external-secrets` into a production-ready, security-hardened solution through 3 major workstreams:
 
 1. **Security Hardening** - Implement JWT/OIDC authentication, enhanced TLS/mTLS, CABundle support, and secret versioning
-2. **PushSecret Capability** - Enable bidirectional secret synchronization with update/deletion policies
-3. **New Provider Integrations** - Add 1Password, Doppler, and Infisical and other such integrations
+2. **New Provider Integrations** - Add 1Password, Doppler, and Infisical and other such integrations
 
 Optional :
 - **Observability & Audit Logging** - Prometheus metrics, structured audit logs, and health endpoints
